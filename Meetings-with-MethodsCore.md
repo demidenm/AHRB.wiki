@@ -1,4 +1,4 @@
-**# Tuesday, May 15, 2018**
+# **Tuesday, May 15, 2018**
 First meeting with methods to discuss first script and data pulling questions
 ## First Level
 * Discussed the error we were receiving when trying to run multiple MID runs using the first level script. Were unable to recreate the issue, but may be a result of the earlier permissions on the folder. Monitor accordingly.
